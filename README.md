@@ -144,7 +144,6 @@ File_parser_crud/
 │   ├── utils.py          # File parsing helpers
 │   └── routes/           # API routes
 │
-├── migrations/           # Alembic migrations
 ├── uploads/              # Uploaded files
 ├── init_db.py            # DB initialization script
 ├── requirements.txt
