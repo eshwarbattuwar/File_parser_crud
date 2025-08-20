@@ -1,0 +1,101 @@
+{
+    "info": {
+        "name": "File Parser CRUD API",
+        "description": "Postman collection for testing File Parser CRUD operations with CSV upload.",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Upload File",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "accept",
+                        "value": "application/json"
+                    },
+                    {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data"
+                    }
+                ],
+                "body": {
+                    "mode": "formdata",
+                    "formdata": [
+                        {
+                            "key": "file",
+                            "type": "file",
+                            "src": "sample.csv"
+                        }
+                    ]
+                },
+                "url": {
+                    "raw": "http://127.0.0.1:8000/files/upload",
+                    "protocol": "http",
+                    "host": [
+                        "127.0.0.1"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "files",
+                        "upload"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "List Files",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "http://127.0.0.1:8000/files/",
+                    "protocol": "http",
+                    "host": [
+                        "127.0.0.1"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "files",
+                        ""
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Get File by ID",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "http://127.0.0.1:8000/files/1",
+                    "protocol": "http",
+                    "host": [
+                        "127.0.0.1"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "files",
+                        "1"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Delete File by ID",
+            "request": {
+                "method": "DELETE",
+                "url": {
+                    "raw": "http://127.0.0.1:8000/files/1",
+                    "protocol": "http",
+                    "host": [
+                        "127.0.0.1"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "files",
+                        "1"
+                    ]
+                }
+            }
+        }
+    ]
+}
